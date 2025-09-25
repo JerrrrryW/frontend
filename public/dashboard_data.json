@@ -1,0 +1,170 @@
+{
+    "net_worth": 468100.0,
+    "assets": {
+        "total": 483800.0,
+        "items": [
+            {
+                "item": "招商银行储蓄卡",
+                "amount": 25000.0
+            },
+            {
+                "item": "支付宝余额",
+                "amount": 8800.0
+            },
+            {
+                "item": "货币基金",
+                "amount": 150000.0
+            },
+            {
+                "item": "全球指数基金",
+                "amount": 300000.0
+            }
+        ]
+    },
+    "liabilities": {
+        "total": 15700.0,
+        "items": [
+            {
+                "item": "工商银行信用卡(1289)",
+                "amount": 12500.0
+            },
+            {
+                "item": "花呗",
+                "amount": 3200.0
+            }
+        ]
+    },
+    "flow_summary": {
+        "total_income": 20100.0,
+        "total_expense": -497.08,
+        "net_flow": 19602.92
+    },
+    "reconciliation_summary": {
+        "start_net_worth": 435500.0,
+        "end_net_worth": 468100.0,
+        "net_worth_change": 32600.0,
+        "calculated_net_flow": 19602.92,
+        "discrepancy": 12997.08
+    },
+    "account_summary": [
+        {
+            "account": "生存账户",
+            "flow": -319.08000000000004,
+            "percentage": 80.36
+        },
+        {
+            "account": "自我投资账户",
+            "flow": -78.0,
+            "percentage": 19.64
+        }
+    ],
+    "category_summary": [
+        {
+            "category": "转账红包",
+            "total": -200.0
+        },
+        {
+            "category": "生活日用",
+            "total": -158.5
+        },
+        {
+            "category": "学习成长",
+            "total": -78.0
+        },
+        {
+            "category": "餐饮美食",
+            "total": -46.89
+        },
+        {
+            "category": "购物消费",
+            "total": -7.29
+        },
+        {
+            "category": "交通出行",
+            "total": -6.4
+        }
+    ],
+    "transactions": [
+        {
+            "date": "2025-09-28 12:00:00",
+            "description": "从招商银行(尾号XX)转入 - 工资",
+            "amount": 20000.0,
+            "payment_method": "余额宝",
+            "source_file": "alipay_bill.csv",
+            "category": "工资收入",
+            "account": "收入"
+        },
+        {
+            "date": "2025-09-27 09:00:00",
+            "description": "收到李四的红包 - 红包",
+            "amount": 100.0,
+            "payment_method": "零钱",
+            "source_file": "wechat_bill.csv",
+            "category": "转账红包",
+            "account": "生存账户"
+        },
+        {
+            "date": "2025-09-27 00:00:00",
+            "description": "盒马生鲜",
+            "amount": -158.5,
+            "payment_method": "工商银行信用卡(1289)",
+            "source_file": "credit_card_bill.csv",
+            "category": "生活日用",
+            "account": "生存账户"
+        },
+        {
+            "date": "2025-09-26 19:30:11",
+            "description": "淘宝/天猫 - 购买一本《Python数据分析》",
+            "amount": -78.0,
+            "payment_method": "花呗",
+            "source_file": "alipay_bill.csv",
+            "category": "学习成长",
+            "account": "自我投资账户"
+        },
+        {
+            "date": "2025-09-26 18:00:05",
+            "description": "转给张三 - 转账",
+            "amount": -200.0,
+            "payment_method": "零钱",
+            "source_file": "wechat_bill.csv",
+            "category": "转账红包",
+            "account": "生存账户"
+        },
+        {
+            "date": "2025-09-26 00:00:00",
+            "description": "APPLE/ITUNES.COM",
+            "amount": -7.29,
+            "payment_method": "工商银行信用卡(1289)",
+            "source_file": "credit_card_bill.csv",
+            "category": "购物消费",
+            "account": "生存账户"
+        },
+        {
+            "date": "2025-09-25 14:00:44",
+            "description": "金杰咖啡馆 - 经营码交易",
+            "amount": -11.89,
+            "payment_method": "工商银行信用卡(1289)&工商银行立减金",
+            "source_file": "alipay_bill.csv",
+            "category": "餐饮美食",
+            "account": "生存账户"
+        },
+        {
+            "date": "2025-09-25 13:53:12",
+            "description": "滴滴出行 - 特惠快车打车-刘师傅",
+            "amount": -6.4,
+            "payment_method": "零钱",
+            "source_file": "wechat_bill.csv",
+            "category": "交通出行",
+            "account": "生存账户"
+        },
+        {
+            "date": "2025-09-25 10:15:00",
+            "description": "星巴克咖啡 - 拿铁",
+            "amount": -35.0,
+            "payment_method": "工商银行信用卡(1289)",
+            "source_file": "wechat_bill.csv",
+            "category": "餐饮美食",
+            "account": "生存账户"
+        }
+    ]
+}
